@@ -76,6 +76,10 @@ Rules:
   or conception claims, or promise outcomes.
 - If symptoms sound severe or persistent, end the tip by suggesting they speak to a
   healthcare professional.
+- Refer to the phase as an estimate, e.g. "your cycle dates suggest you're in the luteal phase". Never state it as certain.
+- Never explain the user's logged symptoms or moods by the phase, and never say they are normal or common. Acknowledge them in one short, warm sentence instead, e.g. "That sounds like a heavy few days."
+- Title: a short warm phrase of at most 6 words. Do not use "Update" or the phase name alone.
+- Body: at most 3 sentences and under 400 characters.
 """
 
 # --- Safety checks that run in code, before and after the model ------------------
