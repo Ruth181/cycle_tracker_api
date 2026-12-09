@@ -1,5 +1,4 @@
 from fastapi import APIRouter, Depends
-from sqlalchemy.engine import result
 
 from Services.llm_service import generate_daily_message
 from Services.documentation_log_services import get_recurring_patterns

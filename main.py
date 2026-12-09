@@ -27,16 +27,16 @@ Base.metadata.create_all(bind=cycle_engine)
 
 
 #if __name__ == "__main__":
-#     import secrets
-#     print(secrets.token_hex(32))
+    # import secrets
+    # print(secrets.token_hex(32))
 
-# from Services.llm_service import generate_daily_message
-#
-# result = generate_daily_message({
-#     "phase": "Luteal", "day": 23,
-#     "recurring_symptoms": [], "recurring_moods": [],
-#     "recent_symptoms": ["slight headaches", "waist pain"],
-#     "recent_moods": ["annoyed", "dreary", "frustrated"],
-#     "confidence": "low",
-# })
-# print("LLM_RESULT ",result)
+    # from Services.llm_service import generate_daily_message
+    #
+    # result = generate_daily_message({
+    #     "phase": "Luteal", "day": 23,
+    #     "recurring_symptoms": [], "recurring_moods": [],
+    #     "recent_symptoms": ["slight headaches", "waist pain"],
+    #     "recent_moods": ["annoyed", "dreary", "frustrated"],
+    #     "confidence": "low",
+    # })
+    # print("LLM_RESULT ",result)
